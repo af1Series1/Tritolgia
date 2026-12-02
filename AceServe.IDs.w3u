@@ -12,27 +12,9 @@
             "image": "https://i.postimg.cc/Pxw6rKNp/logo1-25-123055.png",
             "stations": [
                 {
-                    "name": "DAZN Baloncesto 720p *",
-                    "image": "https://i.postimg.cc/Pxw6rKNp/logo1-25-123055.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=3cc524b7fd999998c0d14c478e6f9391eb7fdf23",
-                    "info": ""
-                },
-                {
-                    "name": "DAZN Baloncesto 720p **",
-                    "image": "https://i.postimg.cc/Pxw6rKNp/logo1-25-123055.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=69451b843f165edd8a7516adc983c43cefb387ac",
-                    "info": ""
-                },
-                {
                     "name": "DAZN Baloncesto 1080p *",
                     "image": "https://i.postimg.cc/Pxw6rKNp/logo1-25-123055.png",
                     "url": "http://127.0.0.1:6878/ace/getstream?id=197bc4543a34b3667c4bd0ae5756fdd0b1c525f3",
-                    "info": ""
-                },
-                {
-                    "name": "DAZN Baloncesto 1080p **",
-                    "image": "https://i.postimg.cc/Pxw6rKNp/logo1-25-123055.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=44ec6bd666d3e040b20aa38368767fdf6da66bdb",
                     "info": ""
                 },
                 {
@@ -42,75 +24,15 @@
                     "info": ""
                 },
                 {
-                    "name": "DAZN Baloncesto 2 720p *",
+                    "name": "DAZN Baloncesto 1080p **",
                     "image": "https://i.postimg.cc/Pxw6rKNp/logo1-25-123055.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=add01077678e4ad3ddb9df802db926573f3ca089",
-                    "info": ""
-                },
-                {
-                    "name": "DAZN Baloncesto 2 1080p **",
-                    "image": "https://i.postimg.cc/Pxw6rKNp/logo1-25-123055.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=540bb3f674abcbda804bcdfe6b92ff2f93e8ca45",
-                    "info": ""
-                },
-                {
-                    "name": "DAZN Baloncesto 3 1080p **",
-                    "image": "https://i.postimg.cc/Pxw6rKNp/logo1-25-123055.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=2ac4c51ddfd5985249c92778c2970eb12e251173",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=44ec6bd666d3e040b20aa38368767fdf6da66bdb",
                     "info": ""
                 },
                 {
                     "name": "M+ Baloncesto 1080p *",
                     "image": "https://i.postimg.cc/Pxw6rKNp/logo1-25-123055.png",
                     "url": "http://127.0.0.1:6878/ace/getstream?id=c163653b1f2640f6e540ce7eb12f5dd5cb7207f1",
-                    "info": ""
-                },
-                {
-                    "name": "M+ Baloncesto 1080p **",
-                    "image": "https://i.postimg.cc/Pxw6rKNp/logo1-25-123055.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=a392f5187d4af5959d7eed5653e6d167cea32708",
-                    "info": ""
-                },
-                {
-                    "name": "M+ Baloncesto 2 1080p *",
-                    "image": "https://i.postimg.cc/Pxw6rKNp/logo1-25-123055.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=d8141538ee44f1a0f441b4457111187b980a758b",
-                    "info": ""
-                },
-                {
-                    "name": "M+ Baloncesto 2 1080p **",
-                    "image": "https://i.postimg.cc/Pxw6rKNp/logo1-25-123055.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=9d22536b64566f42ce9b7515a5222fc9a722ba44",
-                    "info": ""
-                },
-                {
-                    "name": "M+ Baloncesto 3 1080p *",
-                    "image": "https://i.postimg.cc/Pxw6rKNp/logo1-25-123055.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=38baf312943a30256ffcb1a604e43939555aff9f",
-                    "info": ""
-                },
-                {
-                    "name": "M+ Baloncesto 3 1080p **",
-                    "image": "https://i.postimg.cc/Pxw6rKNp/logo1-25-123055.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=1a03d0a200849796398f508e950d3c3a41c59f4d",
-                    "info": ""
-                },
-                {
-                    "name": "M+ Baloncesto 4 1080p *",
-                    "image": "https://i.postimg.cc/Pxw6rKNp/logo1-25-123055.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=fdde7f38688aaf033eb05388915afc65b07db1d6",
-                    "info": ""
-                },
-                {
-                    "name": "M+ Baloncesto 4 1080p **",
-                    "image": "https://i.postimg.cc/Pxw6rKNp/logo1-25-123055.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=6a9da101b68835b428cb08c2c42efb69da656eb8",
-                    "info": ""
-                },
-                {
-                    "name": "M+ Baloncesto 5 1080p *",
-                    "image": "https://i.postimg.cc/Pxw6rKNp/logo1-25-123055.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=604c09ed995f81adc86c32631517394f9efb1bbf",
                     "info": ""
                 }
             ]
@@ -129,18 +51,6 @@
                     "name": "DAZN 1 720p **",
                     "image": "https://i.postimg.cc/g0kVtxxx/logo1-17-10546-removebg-preview.png",
                     "url": "http://127.0.0.1:6878/ace/getstream?id=a9dc100972b76e51a5d45be55ada3f351069625f",
-                    "info": ""
-                },
-                {
-                    "name": "DAZN 1 1080p *",
-                    "image": "https://i.postimg.cc/g0kVtxxx/logo1-17-10546-removebg-preview.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=357c8503bb582eb6f67517052249ae1a44d48cda",
-                    "info": ""
-                },
-                {
-                    "name": "DAZN 1 1080p **",
-                    "image": "https://i.postimg.cc/g0kVtxxx/logo1-17-10546-removebg-preview.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=3cc0a111f7a3e5f1408c8110b01269d235d3c5b4",
                     "info": ""
                 },
                 {
@@ -168,6 +78,12 @@
             "image": "https://i.postimg.cc/GptKzZBr/Eurosport-1-symbol.png",
             "stations": [
                 {
+                    "name": "Eurosport 1 1080p *",
+                    "image": "https://i.postimg.cc/GptKzZBr/Eurosport-1-symbol.png",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=e1b859d6fdb5c9bc872bf6ba02c8cd21f1d4f6bf",
+                    "info": ""
+                },
+                {
                     "name": "Eurosport 1 1080p **",
                     "image": "https://i.postimg.cc/GptKzZBr/Eurosport-1-symbol.png",
                     "url": "http://127.0.0.1:6878/ace/getstream?id=a2bbcf0998b529b38fbca51836d6f09635310712",
@@ -182,9 +98,45 @@
             ]
         },
         {
+            "name": "HYPERMOTION",
+            "image": "https://i.postimg.cc/wv6pvcKC/La-Liga2-new.png",
+            "stations": [
+                {
+                    "name": "LaLiga TV Hypermotion 3 1080p **",
+                    "image": "https://i.postimg.cc/wv6pvcKC/La-Liga2-new.png",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=632b22ad3d774b1011e20879108123f1da6326c7",
+                    "info": ""
+                }
+            ]
+        },
+        {
             "name": "LA LIGA",
             "image": "https://i.postimg.cc/NM8kNBZq/La-Liga-New.png",
             "stations": [
+                {
+                    "name": "DAZN LaLiga 720p *",
+                    "image": "https://i.postimg.cc/HxsLWGGn/dazn-laliga-new.png",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=474c09e3e2f551d97b6da4f08ba903799cf7e8e2",
+                    "info": ""
+                },
+                {
+                    "name": "DAZN LaLiga 720p **",
+                    "image": "https://i.postimg.cc/HxsLWGGn/dazn-laliga-new.png",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=7c11e2a3b65de18c1462c8d8d97d2370ceea6d7f",
+                    "info": ""
+                },
+                {
+                    "name": "DAZN LaLiga 1080p *",
+                    "image": "https://i.postimg.cc/HxsLWGGn/dazn-laliga-new.png",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=13c69c7df19c8c323800d5a3dc6da20f38e295e4",
+                    "info": ""
+                },
+                {
+                    "name": "DAZN LaLiga 1080p **",
+                    "image": "https://i.postimg.cc/HxsLWGGn/dazn-laliga-new.png",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=ff0999e4e6bfed81fc236b2a8283be63a0ba03f6",
+                    "info": ""
+                },
                 {
                     "name": "M+ LaLiga 720p *",
                     "image": "https://i.postimg.cc/NM8kNBZq/La-Liga-New.png",
@@ -192,15 +144,15 @@
                     "info": ""
                 },
                 {
-                    "name": "M+ LaLiga 720p *",
-                    "image": "https://i.postimg.cc/NM8kNBZq/La-Liga-New.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=00974653d1d8c432ef1fa0ef93b63519231faa3f",
-                    "info": ""
-                },
-                {
                     "name": "M+ LaLiga 720p **",
                     "image": "https://i.postimg.cc/NM8kNBZq/La-Liga-New.png",
                     "url": "http://127.0.0.1:6878/ace/getstream?id=1e55e58ae8e246fb7ea7129e23d4b1c190c2293b",
+                    "info": ""
+                },
+                {
+                    "name": "M+ LaLiga 1080p *",
+                    "image": "https://i.postimg.cc/NM8kNBZq/La-Liga-New.png",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=882fd5082c2848801d964b76174c8bfdc571e6f5",
                     "info": ""
                 },
                 {
@@ -228,39 +180,21 @@
                     "info": ""
                 },
                 {
-                    "name": "M+ LaLiga 2 1080p *",
+                    "name": "M+ LaLiga 4 720p **",
                     "image": "https://i.postimg.cc/NM8kNBZq/La-Liga-New.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=31f112e4cb9900acb4d535c385a12b25d7257531",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=3787f543a05d3cf04053c6998c5c1d98b917fe1a",
                     "info": ""
                 },
                 {
-                    "name": "M+ LaLiga 2 1080p **",
+                    "name": "M+ LaLiga 4 1080p *",
                     "image": "https://i.postimg.cc/NM8kNBZq/La-Liga-New.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=ebeefb28d9bb1740cef78bb3d886a6670a729618",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=7fb2b63c9fe47472f88a7f510a21944f4bdf3ee1",
                     "info": ""
                 },
                 {
-                    "name": "M+ LaLiga 3 720p *",
+                    "name": "M+ LaLiga Bar 1080p *",
                     "image": "https://i.postimg.cc/NM8kNBZq/La-Liga-New.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=dcd57d0d844f62c749a7532026b24e73b4e07d27",
-                    "info": ""
-                },
-                {
-                    "name": "M+ LaLiga 3 720p **",
-                    "image": "https://i.postimg.cc/NM8kNBZq/La-Liga-New.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=449af4c9b33243f6ae2914ccb12268b4b9101e82",
-                    "info": ""
-                },
-                {
-                    "name": "M+ LaLiga 3 1080p *",
-                    "image": "https://i.postimg.cc/NM8kNBZq/La-Liga-New.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=01c53c601b9a05cdfd7c1923548969e5e6e64187",
-                    "info": ""
-                },
-                {
-                    "name": "M+ LaLiga 3 1080p **",
-                    "image": "https://i.postimg.cc/NM8kNBZq/La-Liga-New.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=676f9a9d0fb6975134b0f10ef10e8dd33277a994",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=46d227244497b5258b4d06fe079a634aa7be8ebc",
                     "info": ""
                 }
             ]
@@ -278,37 +212,19 @@
                 {
                     "name": "M+ Liga de Campeones 1080p **",
                     "image": "https://i.postimg.cc/NFLRGSbF/logo-champions.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=96582da8f1729dd191bc2b8d4e1dd982db272c18",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=c4695bfdf840d84fad9b2cb0590cbc0580182168",
                     "info": ""
                 },
                 {
                     "name": "M+ Liga de Campeones 1080p **",
                     "image": "https://i.postimg.cc/NFLRGSbF/logo-champions.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=c4695bfdf840d84fad9b2cb0590cbc0580182168",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=96582da8f1729dd191bc2b8d4e1dd982db272c18",
                     "info": ""
                 },
                 {
                     "name": "M+ Liga de Campeones 2 1080p **",
                     "image": "https://i.postimg.cc/NFLRGSbF/logo-champions.png",
                     "url": "http://127.0.0.1:6878/ace/getstream?id=751336db5064e6cc41f1485fd10d7df0a4641a3a",
-                    "info": ""
-                }
-            ]
-        },
-        {
-            "name": "MOVISTAR",
-            "image": "https://i.postimg.cc/YqJpfzfk/logo1-16-175117.png",
-            "stations": [
-                {
-                    "name": "MOVISTAR PLUS 1080p *",
-                    "image": "https://i.postimg.cc/YqJpfzfk/logo1-16-175117.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=3be2653f8a13e731572ac5a3e01200397f4d3f59",
-                    "info": ""
-                },
-                {
-                    "name": "MOVISTAR PLUS 1080p **",
-                    "image": "https://i.postimg.cc/YqJpfzfk/logo1-16-175117.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=b6374ce88a32a870f7a832e132fe898cb2ec07e6",
                     "info": ""
                 }
             ]
@@ -330,15 +246,15 @@
                     "info": ""
                 },
                 {
-                    "name": "M+ Golf 1080p **",
-                    "image": "https://i.postimg.cc/yx9c39GB/logo1-17-10417-removebg-preview.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=314f1908ffe326b422bd8060e97744752aac6eac",
+                    "name": "M+ Deportes 4 1080p **",
+                    "image": "https://i.postimg.cc/rmxMT8Rg/Logo-M-Deportes.png",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=3bc13b46cf1e1c927ffb7a6b90639bcf111efb91",
                     "info": ""
                 },
                 {
-                    "name": "M+ Vamos 1080p *",
-                    "image": "https://i.postimg.cc/wBRc6GSG/vamos.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=0d1a7eb1d630e1760e69311ae8c6b3277d57fe9e",
+                    "name": "M+ Golf 1080p **",
+                    "image": "https://i.postimg.cc/yx9c39GB/logo1-17-10417-removebg-preview.png",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=314f1908ffe326b422bd8060e97744752aac6eac",
                     "info": ""
                 },
                 {
@@ -352,11 +268,29 @@
                     "image": "https://i.postimg.cc/rmxMT8Rg/Logo-M-Deportes.png",
                     "url": "http://127.0.0.1:6878/ace/getstream?id=f1343bf9e20920f9f96630d2fccc2982513f4099",
                     "info": ""
+                }
+            ]
+        },
+        {
+            "name": "TDT",
+            "image": "https://i.postimg.cc/NfQ1LMZP/logo-spain.png",
+            "stations": [
+                {
+                    "name": "La 1 TVE 1080p **",
+                    "image": "https://i.ibb.co/swhGnw4/La1.jpg",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=ce0fca92582027ca221e06b7b4ba68339a75feff",
+                    "info": ""
                 },
                 {
-                    "name": "M+ VAMOS 2 1080p *",
-                    "image": "https://i.postimg.cc/rmxMT8Rg/Logo-M-Deportes.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=868f11ea75ba7a10f669b86702b92c8157aa7a2d",
+                    "name": "La 2 TVE 1080p **",
+                    "image": "https://i.postimg.cc/13XJ1k3Y/Logo-La2.png",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=38fcaa97b9ec09e276876628a41eb47525a92744",
+                    "info": ""
+                },
+                {
+                    "name": "Telecinco 1080p **",
+                    "image": "https://www.movistarplus.es/recorte/m-NEO/canal/T5.png",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=c7809593eecdcd18cb917cc7cc6168852d8bfbb2",
                     "info": ""
                 }
             ]
@@ -366,15 +300,15 @@
             "image": "https://i.postimg.cc/BnGM4SQC/logo10-31-14448.png",
             "stations": [
                 {
-                    "name": "Esport3 720p *",
-                    "image": "https://i.postimg.cc/0yL26PyR/Esport3.jpg",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=976b0aa3726a1c3ab7290e9336370791515a4d9e",
+                    "name": "A Punt 1080p *",
+                    "image": "https://i.postimg.cc/BnGM4SQC/logo10-31-14448.png",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=d959d04c1522e7d719500701cb65405f8991e09e",
                     "info": ""
                 },
                 {
-                    "name": "Esport3 1080p *",
-                    "image": "https://i.postimg.cc/0yL26PyR/Esport3.jpg",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=2f16e7caa3ded1a6fbced59d9bc9d42eb4cb05ea",
+                    "name": "A Punt 1080p **",
+                    "image": "https://i.postimg.cc/BnGM4SQC/logo10-31-14448.png",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=d8aa8c8ebb69c1be326ae363ef621895784552ae",
                     "info": ""
                 },
                 {
@@ -420,12 +354,6 @@
                     "info": ""
                 },
                 {
-                    "name": "Dazn MotoGP 1080p *",
-                    "image": "https://i.postimg.cc/ZKTPyNjD/logo2-28-91831.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=a07a333a7cd28c9771b0c7c97f1f491c1bb7fa55",
-                    "info": ""
-                },
-                {
                     "name": "Dazn MotoGP 1080p **",
                     "image": "https://i.postimg.cc/ZKTPyNjD/logo2-28-91831.png",
                     "url": "http://127.0.0.1:6878/ace/getstream?id=1fb9b05f30cfa674264a3426167b0b65810571ae",
@@ -440,13 +368,13 @@
                 {
                     "name": "luz *",
                     "image": "https://i.postimg.cc/ZKTPyNjD/logo2-28-91831.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=d31112148afba0bb4ac9112ad8ccec7217942dce",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=be162a5d2a965ab98186d2317f4d172e07e6b38c",
                     "info": ""
                 },
                 {
                     "name": "luz **",
                     "image": "https://i.postimg.cc/ZKTPyNjD/logo2-28-91831.png",
-                    "url": "http://127.0.0.1:6878/ace/getstream?id=565ce4d82e965d2dbc64ac0e38b77ba596e92bfb",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=8c0562a702e1424fc904ac8f900eda3b26e7f96b",
                     "info": ""
                 },
                 {
@@ -471,6 +399,12 @@
                     "name": "NBA League Pass 1080p *",
                     "image": "https://i.postimg.cc/SKjPkzTN/Logo-NBA.png",
                     "url": "http://127.0.0.1:6878/ace/getstream?id=8e695129aeb8a16d5a8b35363c38bb97218a802b",
+                    "info": ""
+                },
+                {
+                    "name": "NBA League Pass 1080p *",
+                    "image": "https://i.postimg.cc/SKjPkzTN/Logo-NBA.png",
+                    "url": "http://127.0.0.1:6878/ace/getstream?id=3a4d97d4c76e21e161f4e99966d81db23e14471b",
                     "info": ""
                 }
             ]
